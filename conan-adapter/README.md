@@ -10,7 +10,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/artipie/conan-adapter/blob/master/LICENSE.txt)
 [![codecov](https://codecov.io/gh/artipie/conan-adapter/branch/master/graph/badge.svg)](https://codecov.io/gh/artipie/conan-adapter)
 [![Hits-of-Code](https://hitsofcode.com/github/artipie/conan-adapter)](https://hitsofcode.com/view/github/artipie/conan-adapter)
-[![Maven Central](https://img.shields.io/maven-central/v/com.artipie/conan-adapter.svg)](https://maven-badges.herokuapp.com/maven-central/com.artipie/conan-adapter)
+[![Maven Central](https://img.shields.io/maven-central/v/com.artipie/conan-adapter.svg)](https://central.sonatype.com/artifact/com.artipie/conan-adapter)
 [![PDD status](http://www.0pdd.com/svg?name=artipie/conan-adapter)](http://www.0pdd.com/p?name=artipie/conan-adapter)
 # Conan Artipie adapter
 

@@ -10,7 +10,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/artipie/goproxy/blob/master/LICENSE.txt)
 [![codecov](https://codecov.io/gh/artipie/go-adapter/branch/master/graph/badge.svg)](https://codecov.io/gh/artipie/go-adapter)
 [![Hits-of-Code](https://hitsofcode.com/github/artipie/go-adapter)](https://hitsofcode.com/view/github/artipie/go-adapter)
-[![Maven Central](https://img.shields.io/maven-central/v/com.artipie/go-adapter.svg)](https://maven-badges.herokuapp.com/maven-central/com.artipie/go-adapter)
+[![Maven Central](https://img.shields.io/maven-central/v/com.artipie/go-adapter.svg)](https://central.sonatype.com/artifact/com.artipie/go-adapter)
 [![PDD status](http://www.0pdd.com/svg?name=artipie/go-adapter)](http://www.0pdd.com/p?name=artipie/go-adapter)
 
 This Java library turns your storage

@@ -10,7 +10,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/artipie/artipie/blob/master/LICENSE.txt)
 [![codecov](https://codecov.io/gh/artipie/artipie/branch/master/graph/badge.svg)](https://codecov.io/gh/artipie/debian-adapter)
 [![Hits-of-Code](https://hitsofcode.com/github/artipie/debian-adapter)](https://hitsofcode.com/view/github/artipie/debian-adapter)
-[![Maven Central](https://img.shields.io/maven-central/v/com.artipie/debian-adapter.svg)](https://maven-badges.herokuapp.com/maven-central/com.artipie/debian-adapter)
+[![Maven Central](https://img.shields.io/maven-central/v/com.artipie/debian-adapter.svg)](https://central.sonatype.com/artifact/com.artipie/debian-adapter)
 [![PDD status](http://www.0pdd.com/svg?name=artipie/debian-adapter)](http://www.0pdd.com/p?name=artipie/debian-adapter)
 
 This Java library turns your binary storage

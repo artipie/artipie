@@ -10,7 +10,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/com.artipie/artipie/blob/master/LICENSE.txt)
 [![codecov](https://codecov.io/gh/artipie/artipie/branch/master/graph/badge.svg)](https://codecov.io/gh/artipie/docker-adapter)
 [![Hits-of-Code](https://hitsofcode.com/github/artipie/docker-adapter)](https://hitsofcode.com/view/github/artipie/docker-adapter)
-[![Maven Central](https://img.shields.io/maven-central/v/com.artipie/docker-adapter.svg)](https://maven-badges.herokuapp.com/maven-central/com.artipie/docker-adapter)
+[![Maven Central](https://img.shields.io/maven-central/v/com.artipie/docker-adapter.svg)](https://central.sonatype.com/artifact/com.artipie/docker-adapter)
 [![PDD status](http://www.0pdd.com/svg?name=artipie/docker-adapter)](http://www.0pdd.com/p?name=artipie/docker-adapter)
 
 Docker registry front and back end as Java dependency: front end includes all HTTP API functions

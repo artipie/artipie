@@ -10,7 +10,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/artipie/conda-adapter/blob/master/LICENSE)
 [![codecov](https://codecov.io/gh/artipie/conda-adapter/branch/master/graph/badge.svg)](https://codecov.io/gh/artipie/conda-adapter)
 [![Hits-of-Code](https://hitsofcode.com/github/artipie/conda-adapter)](https://hitsofcode.com/view/github/artipie/conda-adapter)
-[![Maven Central](https://img.shields.io/maven-central/v/com.artipie/conda-adapter.svg)](https://maven-badges.herokuapp.com/maven-central/com.artipie/conda-adapter)
+[![Maven Central](https://img.shields.io/maven-central/v/com.artipie/conda-adapter.svg)](https://central.sonatype.com/artifact/com.artipie/conda-adapter)
 [![PDD status](http://www.0pdd.com/svg?name=artipie/conda-adapter)](http://www.0pdd.com/p?name=artipie/conda-adapter)
 
 This Java library turns your binary storage (files, S3 objects, anything) into Conda repository.

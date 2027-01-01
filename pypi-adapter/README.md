@@ -10,7 +10,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/artipie/pypi-adapter/blob/master/LICENSE.txt)
 [![codecov](https://codecov.io/gh/artipie/pypi-adapter/branch/master/graph/badge.svg)](https://codecov.io/gh/artipie/pypi-adapter)
 [![Hits-of-Code](https://hitsofcode.com/github/artipie/pypi-adapter)](https://hitsofcode.com/view/github/artipie/pypi-adapter)
-[![Maven Central](https://img.shields.io/maven-central/v/com.artipie/pypi-adapter.svg)](https://maven-badges.herokuapp.com/maven-central/com.artipie/pypi-adapter)
+[![Maven Central](https://img.shields.io/maven-central/v/com.artipie/pypi-adapter.svg)](https://central.sonatype.com/artifact/com.artipie/pypi-adapter)
 [![PDD status](http://www.0pdd.com/svg?name=artipie/pypi-adapter)](http://www.0pdd.com/p?name=artipie/pypi-adapter)
 
 This Java library turns Python packages storage (files, S3 objects, anything) 

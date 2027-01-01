@@ -9,7 +9,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/artipie/asto/blob/master/LICENSE.txt)
 [![codecov](https://codecov.io/gh/artipie/asto/branch/master/graph/badge.svg)](https://codecov.io/gh/artipie/asto)
 [![Hits-of-Code](https://hitsofcode.com/github/artipie/asto)](https://hitsofcode.com/view/github/artipie/asto)
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.artipie/asto-core/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.artipie/asto-core)
+[![Maven Central](https://img.shields.io/maven-central/v/com.artipie/asto-core)](https://central.sonatype.com/artifact/com.artipie/asto-core)
 [![PDD status](http://www.0pdd.com/svg?name=artipie/asto)](http://www.0pdd.com/p?name=artipie/asto)
 
 Asto stands for Abstract Storage, an abstraction over physical data storage system.
