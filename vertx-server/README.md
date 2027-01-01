@@ -10,7 +10,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/artipie/artipie/blob/master/LICENSE)
 [![codecov](https://codecov.io/gh/artipie/artipie/branch/master/graph/badge.svg)](https://codecov.io/gh/artipie/vertx-server)
 [![Hits-of-Code](https://hitsofcode.com/github/artipie/vertx-server)](https://hitsofcode.com/view/github/artipie/vertx-server)
-[![Maven Central](https://img.shields.io/maven-central/v/com.artipie/vertx-server.svg)](https://maven-badges.herokuapp.com/maven-central/com.artipie/vertx-server)
+[![Maven Central](https://img.shields.io/maven-central/v/com.artipie/vertx-server.svg)](https://central.sonatype.com/artifact/com.artipie/vertx-server)
 [![PDD status](http://www.0pdd.com/svg?name=artipie/vertx-server)](http://www.0pdd.com/p?name=artipie/vertx-server)
 
 This is a http server based on [HttpServer](https://vertx.io/docs/apidocs/index.html?io/vertx/reactivex/core/http/HttpServer.html) 

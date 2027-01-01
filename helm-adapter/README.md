@@ -10,7 +10,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/artipie/helm-adapter/blob/master/LICENSE.txt)
 [![codecov](https://codecov.io/gh/artipie/helm-adapter/branch/master/graph/badge.svg)](https://codecov.io/gh/artipie/helm-adapter)
 [![Hits-of-Code](https://hitsofcode.com/github/artipie/helm-adapter)](https://hitsofcode.com/view/github/artipie/helm-adapter)
-[![Maven Central](https://img.shields.io/maven-central/v/com.artipie/helm-adapter.svg)](https://maven-badges.herokuapp.com/maven-central/com.artipie/helm-adapter)
+[![Maven Central](https://img.shields.io/maven-central/v/com.artipie/helm-adapter.svg)](https://central.sonatype.com/artifact/com.artipie/helm-adapter)
 [![PDD status](http://www.0pdd.com/svg?name=artipie/helm-adapter)](http://www.0pdd.com/p?name=artipie/helm-adapter)
 
 # Helm adapter

@@ -10,7 +10,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/artipie/composer-adapter/blob/master/LICENSE.txt)
 [![codecov](https://codecov.io/gh/artipie/composer-adapter/branch/master/graph/badge.svg)](https://codecov.io/gh/artipie/composer-adapter)
 [![Hits-of-Code](https://hitsofcode.com/github/artipie/composer-adapter)](https://hitsofcode.com/view/github/artipie/composer-adapter)
-[![Maven Central](https://img.shields.io/maven-central/v/com.artipie/composer-adapter.svg)](https://maven-badges.herokuapp.com/maven-central/com.artipie/composer-adapter)
+[![Maven Central](https://img.shields.io/maven-central/v/com.artipie/composer-adapter.svg)](https://central.sonatype.com/artifact/com.artipie/composer-adapter)
 [![PDD status](http://www.0pdd.com/svg?name=artipie/composer-adapter)](http://www.0pdd.com/p?name=artipie/composer-adapter)
 
 This Java library turns your binary [ASTO](https://github.com/artipie/asto) 

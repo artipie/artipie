@@ -10,7 +10,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/artipie/artipie/blob/master/LICENSE.txt)
 [![codecov](https://codecov.io/gh/artipie/files-adapter/branch/master/graph/badge.svg)](https://codecov.io/gh/artipie/files-adapter)
 [![Hits-of-Code](https://hitsofcode.com/github/artipie/files-adapter)](https://hitsofcode.com/view/github/artipie/files-adapter)
-[![Maven Central](https://img.shields.io/maven-central/v/com.artipie/files-adapter.svg)](https://maven-badges.herokuapp.com/maven-central/com.artipie/files-adapter)
+[![Maven Central](https://img.shields.io/maven-central/v/com.artipie/files-adapter.svg)](https://central.sonatype.com/artifact/com.artipie/files-adapter)
 [![PDD status](http://www.0pdd.com/svg?name=artipie/vertx-server)](http://www.0pdd.com/p?name=artipie/files-adapter)
 
 This is a simple storage, used in a few other projects.

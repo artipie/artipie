@@ -10,7 +10,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/artipie/hexpm-adapter/blob/master/LICENSE.txt)
 [![codecov](https://codecov.io/gh/artipie/hexpm-adapter/branch/master/graph/badge.svg)](https://codecov.io/gh/artipie/hexpm-adapter)
 [![Hits-of-Code](https://hitsofcode.com/github/artipie/hexpm-adapter)](https://hitsofcode.com/view/github/artipie/hexpm-adapter)
-[![Maven Central](https://img.shields.io/maven-central/v/com.artipie/hexpm-adapter.svg)](https://maven-badges.herokuapp.com/maven-central/com.artipie/npm-adapter)
+[![Maven Central](https://img.shields.io/maven-central/v/com.artipie/hexpm-adapter.svg)](https://central.sonatype.com/artifact/com.artipie/npm-adapter)
 [![PDD status](http://www.0pdd.com/svg?name=artipie/hexpm-adapter)](http://www.0pdd.com/p?name=artipie/hexpm-adapter)
 
 ## Hexpm adapter for Elixir and Erlang packages.

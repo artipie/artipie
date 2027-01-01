@@ -10,7 +10,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/com.artipie/artipie/blob/master/LICENSE.txt)
 [![codecov](https://codecov.io/gh/artipie/artipie/branch/master/graph/badge.svg)](https://codecov.io/gh/artipie/nuget-adapter)
 [![Hits-of-Code](https://hitsofcode.com/github/artipie/nuget-adapter)](https://hitsofcode.com/view/github/artipie/nuget-adapter)
-[![Maven Central](https://img.shields.io/maven-central/v/com.artipie/nuget-adapter.svg)](https://maven-badges.herokuapp.com/maven-central/com.artipie/nuget-adapter)
+[![Maven Central](https://img.shields.io/maven-central/v/com.artipie/nuget-adapter.svg)](https://central.sonatype.com/artifact/com.artipie/nuget-adapter)
 [![PDD status](http://www.0pdd.com/svg?name=artipie/nuget-adapter)](http://www.0pdd.com/p?name=artipie/nuget-adapter)
 
 This Java library turns your binary [ASTO](https://github.com/artipie/asto) 
